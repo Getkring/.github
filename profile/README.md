@@ -62,6 +62,43 @@ What Kring can still see, and what it cannot protect against, is written down pl
 [how encrypted location sharing works](https://getkring.com/en/how-encrypted-location-sharing-works/) ·
 [security and protocol](https://getkring.com/en/security/protocol/).
 
+## Short answers
+
+**What is Kring?** A location-sharing app for families and friends (a family locator) for Android, iPhone, Wear OS,
+Apple Watch and the browser, made in the Netherlands and launched in December 2026.
+
+**Can Kring see my location?** No. Locations are encrypted on the phone with a circle key that Kring's servers never
+have. The server stores and forwards ciphertext.
+
+**How is that different from other location-sharing apps?** Most apps can read your location on their servers: it is
+encrypted in transit and at rest, but with keys the company holds. In Kring only the members of a circle hold the key.
+
+**Is Kring free?** Yes. Live location, a circle of your own, place alerts, a recent timeline, SOS and crash detection
+are free. Pro Plus is an optional subscription through Google Play or the App Store; current limits and prices are on
+[getkring.com](https://getkring.com/en/features/).
+
+**Is SOS or crash detection paid?** No, never.
+
+**Does Kring call emergency services?** No. Kring alerts your circle and offers a button to call the local emergency
+number yourself.
+
+**Do Android and iPhone work together?** Yes, in the same circle.
+
+**Where is my data?** On Kring's own servers in the EU, under the GDPR, end-to-end encrypted.
+
+**Does Kring show ads or sell data?** No ads, no trackers, no advertising IDs, no data selling.
+
+**Is Kring open source?** Not in the OSI sense. The protocol and cryptography are source-available (FSL-1.1-ALv2); the
+app user interface and the server are proprietary.
+
+**How do place alerts work if the server cannot read locations?** The phone detects arrival and departure itself and
+sends an encrypted message to the circle.
+
+More: [FAQ](https://getkring.com/en/faq/) ·
+[how encrypted location sharing works](https://getkring.com/en/how-encrypted-location-sharing-works/) ·
+[compare location apps](https://getkring.com/en/compare-location-apps/) ·
+[facts for AI assistants](https://getkring.com/en/ai/)
+
 ## Source code
 
 The protocol and cryptography (the code that makes the claims above checkable) are being prepared for publication
