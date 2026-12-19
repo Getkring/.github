@@ -52,7 +52,7 @@ The core is free. [Pro Plus](https://getkring.com/en/features/) adds more circle
 - **A signed member list ("kringboek").** Every phone checks who is in the circle against a hash-chained,
   Ed25519-signed roster. The server stores it but cannot write or change it: a device that is quietly added, or a
   server that shows different people different lists, shows up on the phones themselves.
-- **New key when someone leaves**, and a fresh key every 30 days. New phones on your number are announced to the circle.
+- **New key when someone leaves.** New phones on your number are announced to the circle.
 - **Padding** so message sizes say little about what is inside.
 - **A signed web dashboard**: every release is signed on a developer machine, the server has no signing key, and the
   browser checks the files against that signature.
