@@ -24,7 +24,7 @@ forwards ciphertext it cannot open. No ads, no trackers, no advertising IDs, and
 
 ## What it does
 
-| | |
+| Feature | What you get |
 | --- | --- |
 | **Live map** | Everyone in your circle on one map: walking, cycling, driving, on a train, flying or sailing, with battery level and an honest "last heard" for every dot. |
 | **Circles** | Family, partner, friends, a travel group: every circle has its own key. Friends circles share an approximate location (about 2 km) by default. Android and iPhone in one circle. |
@@ -77,7 +77,7 @@ Do not open a public issue for it. Design flaws are as welcome as bugs.
 
 ## Contact
 
-| | |
+| For | Write to |
 | --- | --- |
 | Hello | [hello@getkring.com](mailto:hello@getkring.com) |
 | Support | [support@getkring.com](mailto:support@getkring.com) |
