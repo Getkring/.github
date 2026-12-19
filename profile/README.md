@@ -88,7 +88,8 @@ number yourself.
 
 **Does Kring show ads or sell data?** No ads, no trackers, no advertising IDs, no data selling.
 
-**Is Kring open source?** Not in the OSI sense. The protocol and cryptography are source-available (FSL-1.1-ALv2); the
+**Is Kring open source?** Not in the OSI sense. The protocol and cryptography are source-available (FSL-1.1-ALv2) in
+[Getkring/kring-core](https://github.com/Getkring/kring-core); the
 app user interface and the server are proprietary.
 
 **How do place alerts work if the server cannot read locations?** The phone detects arrival and departure itself and
@@ -101,10 +102,12 @@ More: [FAQ](https://getkring.com/en/faq/) ·
 
 ## Source code
 
-The protocol and cryptography (the code that makes the claims above checkable) are being prepared for publication
-under a **source-available** licence (FSL-1.1-ALv2, converting to Apache 2.0 after two years). When it is public it
-will appear here, with the specification, the threat model and test vectors shared by the Dart, browser, Swift and
-Kotlin implementations. Questions in the meantime: **opensource@getkring.com**.
+The protocol and cryptography (the code that makes the claims above checkable) are public in
+**[Getkring/kring-core](https://github.com/Getkring/kring-core)**, under a **source-available** licence
+(FSL-1.1-ALv2, converting to Apache 2.0 after two years). It holds the specification, the threat model and test vectors
+shared by the Dart, browser, Swift and Kotlin implementations. It is the code the web dashboard runs today and the
+apps run from version 0.42.2. The app user interface and the server are not included; the threat model says what that
+means for what you can verify. Questions: **opensource@getkring.com**.
 
 ## Security
 
